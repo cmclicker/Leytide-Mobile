@@ -1,0 +1,35 @@
+.game-shell {
+  padding: 1rem;
+}
+
+.game-header {
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.game-layout {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.game-skills,
+.game-content {
+  padding: 1rem;
+  border: 1px solid #64748b;
+  border-radius: 0.5rem;
+}
+
+.game-skills h2 {
+  text-align: center;
+}
+
+.game-skills ul {
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .game-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
